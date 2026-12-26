@@ -3,8 +3,8 @@ Proje: Hastane Randevu ve Hasta Takip Sistemi
 
 Ogrenci: Muhammed Ali Kose - 25181617024 (1. sube)
 
-YouTube (liste disi) video: <baglanti buraya yazilacak>
-GitHub: <baglanti buraya yazilacak, kullandiysaniz>
+YouTube video: https://youtu.be/gVNgmXsRu1o?si=QNmvE1-deo-ZoZ6h
+GitHub: https://github.com/alikose0/hastane-randevu-sistemi
 
 Java surumu: Java 21 ile yazildi ve denendi. Java 8 ve ustunde de calisir.
 
